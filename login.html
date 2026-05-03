@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <style>
+        /* General page styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Form container */
+        form {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 350px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-top: 0;
+            margin-bottom: 25px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #555;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        /* Row for Remember Me & Forgot Password */
+        .options-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            background-color: #007bff;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        button:hover { background-color: #0056b3; }
+
+        /* Social Login Styling */
+        .social-login {
+            text-align: center;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        .social-btn {
+            display: block;
+            padding: 10px;
+            margin-bottom: 10px;
+            text-decoration: none;
+            color: #333;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .social-btn:hover { background-color: #f8f9fa; }
+        
+        a { color: #007bff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <form action="/login-submit" method="POST">
+        <h2>Login</h2>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="email@example.com" required>
+
+        <label for="psw">Password</label>
+        <input type="password" id="psw" name="password" placeholder="Enter Password" required>
+
+        <!-- Extra Options Section -->
+        <div class="options-row">
+            <label style="font-weight: normal; margin: 0;">
+                <input type="checkbox" name="remember"> Remember me
+            </label>
+            <a href="forgot_pwd.html">Forgot Password?</a>
+        </div>
+
+        <button type="submit">Login</button>
+
+        <!-- Social & Helper Links -->
+        <div class="social-login">
+            <p style="font-size: 14px; color: #777;">Or login with:</p>
+            <a href="#" class="social-btn">Continue with Google</a>
+            <a href="#" class="social-btn">Continue with Facebook</a>
+            
+            <p style="margin-top: 15px; font-size: 14px;">
+                Don't have an account? <a href="register.html">Sign Up</a>
+            </p>
+        </div>
+    </form>
+
+</body>
+</html>
